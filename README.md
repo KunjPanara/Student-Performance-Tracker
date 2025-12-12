@@ -68,7 +68,7 @@ subject-wise performance.
 ### **1. Clone the repository**
 
 ``` bash
-git clone https://github.com/<your-username>/Student-Performance-Tracker.git
+git clone https://github.com/KunjPanara/Student-Performance-Tracker.git
 cd Student-Performance-Tracker
 ```
 
